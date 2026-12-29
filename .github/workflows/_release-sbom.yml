@@ -1,6 +1,6 @@
 name: (reusable) Release — generate + attach SPDX SBOM
 
-# SUPPLY-001 (cw issue wave-av/claude-workstation#4803): every published
+# SUPPLY-001: every published
 # release must carry an SBOM asset. Before this workflow, @wave-av/adk
 # releases had none — this is what wave-av/sdks#92's registry-cleanroom check
 # reports as the gap for adk.
