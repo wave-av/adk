@@ -25,7 +25,7 @@ import { AgentToolkit } from '../tools/AgentToolkit';
  * const agent = new Agent({
  *   name: 'stream-monitor',
  *   instructions: 'Monitor live streams and alert on quality drops',
- *   model: { provider: 'ANTHROPIC', name: 'claude-sonnet-4-6' },
+ *   model: { provider: 'ANTHROPIC', name: 'claude-sonnet-5-6' },
  *   tools,
  * });
  * ```
